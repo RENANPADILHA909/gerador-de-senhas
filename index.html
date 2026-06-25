@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Gerador de Senha</h1>
+    
+    <div class="result-container">
+        <span class="password-display" id="passwordDisplay">Clique em Gerar</span>
+        <button class="btn-copy" id="copyBtn">Copiar</button>
+    </div>
+
+    <div class="strength-wrapper">
+        <span class="strength-text" id="strengthText">Força: -</span>
+        <div class="strength-meter">
+            <div class="strength-bar" id="strengthBar"></div>
+        </div>
+    </div>
+
+    <div class="settings">
+        <div class="setting">
+            <label for="length">Tamanho (Mín. 12): <span id="lengthVal">16</span></label>
+            <input type="range" id="length" min="12" max="64" value="16">
+        </div>
+        <div class="setting-checkbox">
+            <input type="checkbox" id="uppercase" checked>
+            <label for="uppercase">Letras Maiúsculas (A-Z)</label>
+        </div>
+        <div class="setting-checkbox">
+            <input type="checkbox" id="lowercase" checked>
+            <label for="lowercase">Letras Minúsculas (a-z)</label>
+        </div>
+        <div class="setting-checkbox">
+            <input type="checkbox" id="numbers" checked>
+            <label for="numbers">Números (0-9)</label>
+        </div>
+        <div class="setting-checkbox">
+            <input type="checkbox" id="symbols" checked>
+            <label for="symbols">Símbolos (!@#$...)</label>
+        </div>
+    </div>
+
+    <button class="btn-generate" id="generateBtn">Gerar Senha Segura</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
